@@ -1,0 +1,4 @@
+"name","type","length","leftDigits","rightDigits"
+"Data_nota","STRING","19","0","0"
+"Descricao_nota","STRING","135","0","0"
+"Resolvida","STRING","5","0","0"

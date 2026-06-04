@@ -1,0 +1,4 @@
+"name","type","length","leftDigits","rightDigits"
+"Indice","STRING","0","0","0"
+"Cod_Recebimento","STRING","0","0","0"
+"Cod_Parcela","STRING","0","0","0"

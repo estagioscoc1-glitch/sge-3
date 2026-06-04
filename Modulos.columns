@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"CodModulo","INTEGER","2","2","0"
+"Descricao_Modulo","INTEGER","1","1","0"
+"CodCurso","INTEGER","2","2","0"
+"Ano","INTEGER","4","4","0"
+"Semestre","INTEGER","1","1","0"
+"Data_Cadastro","STRING","19","0","0"
+"Ativo","STRING","5","0","0"

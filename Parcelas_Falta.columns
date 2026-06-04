@@ -1,0 +1,5 @@
+"name","type","length","leftDigits","rightDigits"
+"Parcela","STRING","0","0","0"
+"Codigo_Aluno","STRING","0","0","0"
+"Num_Matricula","STRING","0","0","0"
+"turma","STRING","0","0","0"

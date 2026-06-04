@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo","INTEGER","4","4","0"
+"Num_Dossie","INTEGER","4","4","0"
+"Aluno","INTEGER","4","4","0"
+"Nome","STRING","45","0","0"
+"Curso","STRING","21","0","0"
+"Ano","INTEGER","4","4","0"
+"Semestre","INTEGER","1","1","0"

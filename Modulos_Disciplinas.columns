@@ -1,0 +1,6 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo_Indice","INTEGER","3","3","0"
+"Codigo_Curso","STRING","2","0","0"
+"Codigo_Disciplina","INTEGER","3","3","0"
+"Codigo_Modulo","INTEGER","2","2","0"
+"CH","INTEGER","3","3","0"

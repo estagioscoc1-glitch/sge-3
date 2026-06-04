@@ -1,0 +1,4 @@
+"name","type","length","leftDigits","rightDigits"
+"Form_pass","INTEGER","6","6","0"
+"Form_user","STRING","2","0","0"
+"Data_Pass","STRING","0","0","0"

@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo","INTEGER","5","5","0"
+"Codigo_Prova","INTEGER","3","3","0"
+"Codigo_questão","INTEGER","4","4","0"
+"Ano","INTEGER","4","4","0"
+"Semestre","INTEGER","1","1","0"
+"Data","INTEGER","5","5","0"
+"ordem","INTEGER","2","2","0"

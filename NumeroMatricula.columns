@@ -1,0 +1,6 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo","INTEGER","3","3","0"
+"Matricula","INTEGER","3","3","0"
+"Curso","INTEGER","2","2","0"
+"Ano","INTEGER","4","4","0"
+"Semestre","INTEGER","1","1","0"

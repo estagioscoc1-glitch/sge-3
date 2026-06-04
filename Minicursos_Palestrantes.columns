@@ -1,0 +1,3 @@
+"name","type","length","leftDigits","rightDigits"
+"CodPalestrante","INTEGER","3","3","0"
+"Palestrante","STRING","45","0","0"

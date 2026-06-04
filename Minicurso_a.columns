@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo_Matricula_minicurso","INTEGER","4","4","0"
+"Codigo_Minicurso","INTEGER","2","2","0"
+"Codigo_Aluno","INTEGER","4","4","0"
+"Nome_Aluno","STRING","44","0","0"
+"Data_Cadastro","STRING","19","0","0"
+"Ano","INTEGER","4","4","0"
+"Semestre","INTEGER","1","1","0"

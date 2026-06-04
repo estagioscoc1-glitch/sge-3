@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo_Autorizacao","INTEGER","4","4","0"
+"Codigo_Aluno","INTEGER","4","4","0"
+"Matricula","STRING","8","8","0"
+"Nome_aluno","STRING","43","0","0"
+"Turno","INTEGER","1","1","0"
+"Turma","INTEGER","2","2","0"
+"Curso","INTEGER","1","1","0"
